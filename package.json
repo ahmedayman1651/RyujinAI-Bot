@@ -1,0 +1,9 @@
+{
+  "name": "ryujin-arabic-bot",
+  "version": "3.1.0",
+  "main": "index.js",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.0.0",
+    "axios": "^1.6.0"
+  }
+}
